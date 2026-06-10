@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aetheris AI - Automate Your Future</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Sora:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container": "#122131",
+                      "on-secondary": "#4b007e",
+                      "error-container": "#93000a",
+                      "secondary-fixed": "#f1daff",
+                      "on-surface": "#d4e4fa",
+                      "surface-variant": "#273647",
+                      "primary-fixed": "#7df4ff",
+                      "primary-fixed-dim": "#00dbe9",
+                      "on-primary-fixed-variant": "#004f54",
+                      "on-secondary-container": "#f7e6ff",
+                      "error": "#ffb4ab",
+                      "outline-variant": "#3b494b",
+                      "on-tertiary-fixed-variant": "#3f465c",
+                      "on-background": "#d4e4fa",
+                      "outline": "#849495",
+                      "on-tertiary": "#283044",
+                      "on-error-container": "#ffdad6",
+                      "surface-container-lowest": "#010f1f",
+                      "surface-dim": "#051424",
+                      "on-primary": "#00363a",
+                      "tertiary-container": "#d1d9f3",
+                      "inverse-on-surface": "#233143",
+                      "surface-container-high": "#1c2b3c",
+                      "on-primary-fixed": "#002022",
+                      "on-secondary-fixed": "#2d004f",
+                      "secondary-container": "#9d05ff",
+                      "inverse-primary": "#006970",
+                      "inverse-surface": "#d4e4fa",
+                      "surface-tint": "#00dbe9",
+                      "on-primary-container": "#006970",
+                      "primary": "#dbfcff",
+                      "surface-bright": "#2c3a4c",
+                      "on-tertiary-container": "#575e75",
+                      "on-secondary-fixed-variant": "#6b00b0",
+                      "tertiary": "#f5f5ff",
+                      "primary-container": "#00f0ff",
+                      "on-tertiary-fixed": "#131b2e",
+                      "surface": "#051424",
+                      "secondary": "#dfb7ff",
+                      "tertiary-fixed-dim": "#bec6e0",
+                      "secondary-fixed-dim": "#dfb7ff",
+                      "tertiary-fixed": "#dae2fd",
+                      "surface-container-highest": "#273647",
+                      "on-surface-variant": "#b9cacb",
+                      "background": "#051424",
+                      "surface-container-low": "#0d1c2d",
+                      "on-error": "#690005"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "container-max": "1280px",
+                      "margin-mobile": "20px",
+                      "margin-desktop": "64px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "JetBrains Mono"
+                      ],
+                      "display-lg": [
+                              "Sora"
+                      ],
+                      "headline-lg": [
+                              "Sora"
+                      ],
+                      "headline-md": [
+                              "Sora"
+                      ],
+                      "headline-lg-mobile": [
+                              "Sora"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "80px",
+                                      "letterSpacing": "0.04em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0em",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        .glass-card {
+            background-color: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .neon-glow {
+            box-shadow: 0 0 40px rgba(0, 240, 255, 0.15);
+        }
+
+        .hero-overlay {
+            background: linear-gradient(180deg, rgba(2, 6, 23, 0.8) 0%, rgba(5, 20, 36, 1) 100%);
+        }
+
+        .text-gradient {
+            background: linear-gradient(90deg, #dbfcff 0%, #00f0ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+        }
+        
+        .step-line::after {
+            content: '';
+            position: absolute;
+            top: 24px;
+            right: -50%;
+            width: 100%;
+            height: 1px;
+            background: rgba(255, 255, 255, 0.05);
+            z-index: 0;
+        }
+        @media (max-width: 768px) {
+            .step-line::after {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-surface/60 backdrop-blur-xl border-b border-white/10 shadow-2xl shadow-primary/5">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<a class="font-display-lg text-headline-md font-bold text-primary tracking-tight" href="#">Aetheris AI</a>
+<div class="hidden md:flex items-center gap-8 font-body-lg text-body-lg">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#services">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#process">Process</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#results">Results</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#contact">Contact</a>
+</div>
+<button class="hidden md:block bg-primary-container text-on-primary-fixed px-6 py-3 rounded-lg font-label-sm text-label-sm hover:bg-primary-fixed-dim transition-colors active:scale-95 duration-200">
+                Get Started
+            </button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover opacity-40 mix-blend-screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1HVDwSHxCsc0GVnyI7n9-y88MeQDdyofEq9CcOmE0jEpFGNecdkQET0OB8iCmh-9M8Tfd1M2jVMfga-klP3ddi1hMG4vwxu0pjVGmhVkT-MD0PS1F8TyJaFipmbDFC-rhoGn0aTvb0QdXmVgy3T5SlOPTeiclu9SllpXFPMehgudHM7EhWEYeAPTNjmtIuhbm5Zl03ZML7-_FJGn4fl_sSMJc7ZS4czTp2g6S0HyTZ9i322d2Vlh3fQ6bU-xAWVNP1PG0LP9oJVw"/>
+<div class="absolute inset-0 hero-overlay"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center mt-20 md:mt-0">
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-primary mb-6 max-w-4xl mx-auto leading-tight">
+                Automate Your <br/><span class="text-gradient">Future</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-10">
+                Tailored AI solutions for website design, chatbots, and business automation. We engineer precision systems for the modern enterprise.
+            </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<a class="bg-primary-container text-on-primary-fixed px-8 py-4 rounded-lg font-label-sm text-label-sm hover:bg-primary-fixed-dim transition-colors active:scale-95 duration-200 inline-flex items-center justify-center gap-2" href="#services">
+                    Explore Solutions <span class="material-symbols-outlined">arrow_downward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-24 relative bg-surface-container-lowest" id="services">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="mb-16 md:w-2/3">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">Core Intelligence</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Deploy sophisticated automation ecosystems tailored to your operational geometry.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Service 1 -->
+<div class="glass-card rounded-lg p-8 group hover:border-primary-container/50 transition-colors duration-300 flex flex-col h-full">
+<div class="h-48 rounded-lg overflow-hidden mb-6 bg-surface-container relative">
+<img alt="" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500 mix-blend-luminosity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZLO61wjMkafFlLEdzQKzHsjDsUpWAGHjQLIT1JtVifnr7XRctmCKGzTu4bPnTW40dOpuu0xuH1bPhu4xuEqLf7F4i2vkSXb-Kqh6fVeLR0Eh47JFOSXGzL-Dg_x1ndfkIw6NVTymljaew7fkZKmfmvXT110IQdHXefcCyqxWdBUvGYzHrihvCJd1Y1WAlb-9_bkBMtE6UJEL83Tu3NJNiPGX89bUQH35BFGjnDr5Y4k_54UDGFBs_ANH5_AhFbNDNOtsNQuzQ1Sg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim/80 to-transparent"></div>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary-container">web</span>
+<h3 class="font-headline-md text-headline-md text-primary text-xl">AI Website Design</h3>
+</div>
+<p class="font-body-lg text-body-md text-on-surface-variant flex-grow">Generative design systems that adapt to user intent in real-time, creating highly converting digital experiences.</p>
+</div>
+<!-- Service 2 -->
+<div class="glass-card rounded-lg p-8 group hover:border-primary-container/50 transition-colors duration-300 flex flex-col h-full">
+<div class="h-48 rounded-lg overflow-hidden mb-6 bg-surface-container relative">
+<img alt="" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500 mix-blend-luminosity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXdvvnjFZtph-b3SbZXiIb88PQnrD4Ce1MbB915M6hVMKW8ZW2W786dCqqgyaZtQRRmc-Ogf6P9vLOEJlq2bjdWE9jidH0xS9tDX90xYhgrFHPTooAQMg9ColyvvCs8nWoXTkHH1A49HeegMZqMmoJpGFByce30qP7iLRAPLm717HrfB99q5So9OL_e8JkZzir0mqXalnorFP5wIgHkJLKGlw33EGakLr7qbh0sGzhWqu2Be0zAeWVZjRh_XUcXXBegx9T3H2ibR0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim/80 to-transparent"></div>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary-container">smart_toy</span>
+<h3 class="font-headline-md text-headline-md text-primary text-xl">AI Chatbots</h3>
+</div>
+<p class="font-body-lg text-body-md text-on-surface-variant flex-grow">Conversational interfaces powered by deep learning, capable of complex reasoning and empathetic customer resolution.</p>
+</div>
+<!-- Service 3 -->
+<div class="glass-card rounded-lg p-8 group hover:border-primary-container/50 transition-colors duration-300 flex flex-col h-full">
+<div class="h-48 rounded-lg overflow-hidden mb-6 bg-surface-container relative">
+<img alt="" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500 mix-blend-luminosity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0FMZ-MAls-Eiqwk5alv-msLA7de2t7mPVgtXv9umjblCQrMFOIVXQZqRsf4YO4zUDpj9uJ6ggtidvvlD-x5pYI26uXCYns4ZxWKlnTj-0nXvetyCFuewfHTMQ7n2mDqrZZQBmFpEgOeqMvOuuaDdUAnI9GBP-M4Alq1KmYYC5da4lBkCgBjyUtruGr6CORwHnQekQnXIpPz6OV-cLQoRBs1IhXs1IZgjJVTae94RqMwnBI8BsPWV5hwRgYsavC1zrhDgpWCrNI9s"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim/80 to-transparent"></div>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-primary-container">account_tree</span>
+<h3 class="font-headline-md text-headline-md text-primary text-xl">Business Automation</h3>
+</div>
+<p class="font-body-lg text-body-md text-on-surface-variant flex-grow">End-to-end workflow optimization. We map, analyze, and automate repetitive tasks across your enterprise stack.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full py-16 border-t border-white/5">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-8">
+<div class="font-display-lg text-headline-md text-primary text-2xl">Aetheris AI</div>
+<div class="flex gap-6 font-label-sm text-label-sm text-on-surface-variant">
+<a class="hover:text-primary-fixed transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary-fixed transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-primary-fixed transition-colors" href="#">LinkedIn</a>
+<a class="hover:text-primary-fixed transition-colors" href="#">GitHub</a>
+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">
+                © 2024 Aetheris AI Automation Agency. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>
